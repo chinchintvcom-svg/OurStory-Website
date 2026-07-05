@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#2d0e0b">
+  <title>Our Story</title>
+  <meta name="description" content="Our Story — photos, songs, videos, letters, games, and memories.">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css?v=2.1.0">
+</head>
+<body>
+  <div id="viewport" class="viewport" aria-live="polite">
+    <main id="app" class="stage">
+      <section class="scene wood-scene fallback-scene">
+        <img class="deco journal loading-journal" src="media/images/open_journal.png" alt="Open journal">
+        <div class="glass-panel fallback-panel">
+          <h1 class="script-title">Our Story ♡</h1>
+          <p>Loading your memories...</p>
+        </div>
+      </section>
+    </main>
+  </div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <audio id="background-music" loop preload="auto"></audio>
+  <audio id="ui-click" preload="auto" src="media/sounds/click.wav"></audio>
+  <audio id="ui-correct" preload="auto" src="media/sounds/correct.wav"></audio>
+  <audio id="ui-wrong" preload="auto" src="media/sounds/wrong.wav"></audio>
+  <audio id="ui-unlock" preload="auto" src="media/sounds/unlock.wav"></audio>
+  <audio id="ui-transition" preload="auto" src="media/sounds/transition.wav"></audio>
+  <button id="sound-toggle" class="sound-toggle" type="button" aria-label="Play background music" title="Play background music">🔇</button>
+  <script src="data.js?v=2.1.0"></script>
+  <script src="app.js?v=2.1.0"></script>
+</body>
+</html>
